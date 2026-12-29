@@ -1,0 +1,8 @@
+name: "arabic-homework-grader-pdf"
+title: "Arabic Homework Grader PDF"
+description: "Grade Arabic student homework photos (workbooks or notebooks) against a model answer key, work out the correct page order from printed page numbers, lesson titles and activity letters, and generate a polished RTL A4 PDF report with color-coded annotated photos and correction tables, one homework page per PDF page. Use whenever the user asks to correct or grade homework photos (صحح الواجب, تصحيح واجب, صحح للبنت/للطالب, ملف تصحيح PDF), compare student answers with a model answer key (نموذج الإجابة), or produce a structured Arabic correction report."
+category: "Learning and customization"
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
